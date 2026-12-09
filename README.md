@@ -66,6 +66,20 @@ I enjoy learning new technologies, solving problems, and building practical proj
 
 ---
 
+## 🏆 Certifications
+
+### 1. Cyber Security with AI – Internshala
+[![Internshala Certificate](internshala-cyber-security-with-ai.png)](internshala-cyber-security-with-ai.png)
+
+### 2. Cybersecurity Analyst Job Simulation – Forage (Tata)
+[![Forage Certificate](tata-forage-cybersecurity-job-simulation.png)](tata-forage-cybersecurity-job-simulation.png)
+
+### 3. Introduction to Cybersecurity Awareness – HP LIFE
+[![HP LIFE Certificate](hp-life-cybersecurity-awareness.png)](hp-life-cybersecurity-awareness.png)
+
+### 4. Python Programming with DSA Internship – YBI Foundation
+[![YBI Certificate](ybi-python-programming-dsa-internship.png)](ybi-python-programming-dsa-internship.png)
+
 ###  Current Focus
 
 - Learning Cybersecurity and Ethical Hacking.

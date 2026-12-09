@@ -1,4 +1,5 @@
-# Hi there, I'm Aamir! 👋
+
+<h1 align="center">Hi there, I'm Aamir! 👋</h1>
 
 ### Cybersecurity Enthusiast | B.Tech Computer Science Student
 
@@ -6,28 +7,26 @@ I'm a Computer Science and Engineering student passionate about Cybersecurity, P
 
 I enjoy learning new technologies, solving problems, and building practical projects to improve my technical skills.
 
----
 
-###  About Me
+<h2 align="center">About Me</h2>
 
 - B.Tech in Computer Science & Engineering (2023–2027)
 - Interested in Cybersecurity and Ethical Hacking
-- Learning Python, Java, C/C++, and SQL
+- Learning Python, Java, C, R and SQL
 - Exploring Linux, Computer Networks, and Security Monitoring
 - Building practical projects to develop my technical skills
 - Always curious to learn and explore new technologies
 
----
 
-###  Technical Skills
+<h2 align="center">Technical Skills</h2>
 
-**Programming Languages**
+#### > Programming Languages
 - Python
 - Java
 - C / C++
 - SQL
 
-**Cybersecurity & Networking**
+#### > Cybersecurity & Networking
 - Ethical Hacking Fundamentals
 - Network Security
 - Linux
@@ -35,20 +34,18 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - Burp Suite
 - OWASP Fundamentals
 
-**Web Technologies**
+#### > Web Technologies
 - HTML
 - CSS
 - JavaScript
 - Flask
 
-**Tools**
+#### > Tools
 - Git & GitHub
 - VS Code
 - Kali Linux
 
----
-
-###  Featured Projects
+<h2 align="center">Featured Projects</h2>
 
 **1. PasswordGuard – Password Security Analyzer**
 
@@ -64,23 +61,42 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - Detects brute-force attempts.
 - Generates alerts for suspicious login activity.
 
----
 
-## 🏆 Certifications
+<h2 align="center">Certifications</h2>
 
-### 1. Cyber Security with AI – Internshala
-[![Internshala Certificate](internshala-cyber-security-with-ai.png)](internshala-cyber-security-with-ai.png)
 
-### 2. Cybersecurity Analyst Job Simulation – Forage (Tata)
-[![Forage Certificate](tata-forage-cybersecurity-job-simulation.png)](tata-forage-cybersecurity-job-simulation.png)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Cyber Security with AI – Internshala</strong><br><br>
+      <a href="internshala-cyber-security-with-ai.png">
+        <img src="internshala-cyber-security-with-ai.png" width="100%" alt="Internshala Certificate">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Cybersecurity Analyst – Forage (Tata)</strong><br><br>
+      <a href="tata-forage-cybersecurity-job-simulation.png">
+        <img src="tata-forage-cybersecurity-job-simulation.png" width="100%" alt="Forage Certificate">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Cybersecurity Awareness – HP LIFE</strong><br><br>
+      <a href="hp-life-cybersecurity-awareness.png">
+        <img src="hp-life-cybersecurity-awareness.png" width="100%" alt="HP LIFE Certificate">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Python Programming with DSA – YBI</strong><br><br>
+      <a href="ybi-python-programming-dsa-internship.png">
+        <img src="ybi-python-programming-dsa-internship.png" width="100%" alt="YBI Certificate">
+      </a>
+    </td>
+  </tr>
+</table>
 
-### 3. Introduction to Cybersecurity Awareness – HP LIFE
-[![HP LIFE Certificate](hp-life-cybersecurity-awareness.png)](hp-life-cybersecurity-awareness.png)
-
-### 4. Python Programming with DSA Internship – YBI Foundation
-[![YBI Certificate](ybi-python-programming-dsa-internship.png)](ybi-python-programming-dsa-internship.png)
-
-###  Current Focus
+<h2 align="center">Current Focus</h2>
 
 - Learning Cybersecurity and Ethical Hacking.
 - Improving Python and Java programming skills.
@@ -89,7 +105,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 
 ---
 
-###  Connect With Me
+<h2 align="center">Connect With Me.....</h2>
 
 - GitHub: [Aamir021](https://github.com/Aamir021)
 

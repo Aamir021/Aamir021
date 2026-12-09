@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi there, I'm Aamir! 👋</h1>
+# Hi there, I'm Aamir! 👋
 
 ### Cybersecurity Enthusiast | B.Tech Computer Science Student
 
@@ -8,7 +8,7 @@ I'm a Computer Science and Engineering student passionate about Cybersecurity, P
 I enjoy learning new technologies, solving problems, and building practical projects to improve my technical skills.
 
 
-<h2 align="center">About Me</h2>
+## About Me
 
 - B.Tech in Computer Science & Engineering (2023–2027)
 - Interested in Cybersecurity and Ethical Hacking
@@ -18,7 +18,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - Always curious to learn and explore new technologies
 
 
-<h2 align="center">Technical Skills</h2>
+## Technical Skills
 
 #### > Programming Languages
 - Python
@@ -45,7 +45,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - VS Code
 - Kali Linux
 
-<h2 align="center">Featured Projects</h2>
+## Featured Projects
 
 **1. PasswordGuard – Password Security Analyzer**
 
@@ -62,7 +62,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - Generates alerts for suspicious login activity.
 
 
-<h2 align="center">Certifications</h2>
+## Certifications
 
 
 <table>
@@ -96,7 +96,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
   </tr>
 </table>
 
-<h2 align="center">Current Focus</h2>
+## Current Focus
 
 - Learning Cybersecurity and Ethical Hacking.
 - Improving Python and Java programming skills.
@@ -105,7 +105,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 
 ---
 
-<h2 align="center">Connect With Me.....</h2>
+## Connect With Me.....
 
 - GitHub: [Aamir021](https://github.com/Aamir021)
 
